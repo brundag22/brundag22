@@ -6,7 +6,7 @@
 <!-- Animated Typing Hero -->
 <div align="center">
   <a href="https://github.com/brundag22">
-    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=CSE+Undergrad+%40+JNNCE+%7C+Full-Stack+%26+Offline-First+Builder;Crafting+Spring+Boot+APIs%2C+React+Graphs+%26+ML+Pipelines;NASA+Space+Apps+%26+Hackathon+Innovator+%F0%9F%9A%80" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=21&duration=2800&pause=900&color=00F5D4&center=true&vCenter=true&multiline=true&repeat=true&width=760&height=85&lines=CSE+Undergrad+%40+JNNCE+%7C+Full-Stack+%26+Offline-First+Builder;Crafting+Spring+Boot+APIs%2C+React+Graphs+%26+ML+Pipelines;Hirequest+%26+Hackathon+Innovator+%F0%9F%9A%80" alt="Typing SVG" />
   </a>
 </div>
 
